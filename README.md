@@ -1,5 +1,7 @@
 # Orders platform: from notebook to pipeline
 
+NOTE: I completed this exercise using ONLY AI as suggested by the workshop convenor. 
+
 Hands-on exercises for **Quicker workflows with GenAI**.
 
 An analyst has handed you `notebooks/orders_cleaning.ipynb`. It cleans the raw orders export and works out daily revenue, and it works on their laptop. Your job is to turn it into a tested, scheduled pipeline, with a coding agent doing the typing and you doing the engineering.
